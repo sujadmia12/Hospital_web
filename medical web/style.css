@@ -1,0 +1,488 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* hader part start */
+
+header{
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);     
+}
+.nav-containar{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 20px 30px;
+    max-width: 1200px;
+     
+}
+.logo-containar h3{
+    color: #0D7A4F;
+    font-weight: 600;
+    font-size: 24px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    cursor: pointer;
+}
+.nav-contant ul {
+    display: flex;
+    list-style: none;
+    font-size: 15.2px;
+    font-weight: 400;
+    gap: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    cursor: pointer;
+}
+.nav-contant ul li{
+    margin-top: 9px;
+}
+.Appointment-btn{
+    background-color: #0D7A4F;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 5px;
+     text-decoration: none;
+}
+.Appointment-btn:hover{
+    background-color: #0A5F3D;
+}
+.nav-contant ul li:hover{
+    color: #0D7A4F;
+}
+
+/* header part close */
+
+/* Hero section part start */
+.hero-part{
+    height: 600px;
+    background-color: #f8faf9;
+    color: #000;
+    padding: 0 60px;
+    display: flex;
+    justify-content: center;
+     
+}
+ 
+.hero-container{
+    display: grid;
+    max-width: 1200px;
+    width: 100%;
+    gap: 50px;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+}
+.hero-containt h1{
+    font-size: 52.2px;
+    color: #1A1A1A;
+    font-weight: 700;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-bottom: 30px;
+}
+.hero-containt p{
+    font-size: 18.2px;
+    font-weight: 400;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #555555;
+    line-height: 30px;
+    margin-bottom: 60px;
+}
+.visit-btn{
+    background-color:#0D7A4F;
+    color:#ffffff;
+    padding: 20px 30px;
+    border-radius: 4px;
+    text-decoration: none;
+    border: 2px solid #cbebe3;
+    font-size: 16px;
+    margin-right: 10px;
+    font-weight: 500;
+    
+    
+
+}
+.service-btn{
+    background-color: transparent;
+    color: #0D7A4F;
+    padding: 20px 30px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 16px;
+    border: 2px solid #0A5F3D;
+    margin-left: 10px;
+    font-weight: 500;
+   
+}
+.hero-img img{
+    height: 450px;
+    width: 100%;
+    border-radius: 8px;
+}
+.visit-btn:hover{
+    background-color: #0A5F3D;
+    cursor: pointer;
+}
+.service-btn:hover{
+    background-color: #F0F7F4;
+}
+/* Hero section part close */
+
+
+
+/* Multiplication part start */
+ 
+.Multiplication{
+display: grid;
+grid-template-columns: repeat(4,1fr);
+padding: 40px 80px;
+border-top: 1px solid #444;
+border-bottom: 1px solid #444;
+}
+
+.Multiplication h3{
+    color: #0D7A4F;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 15px;
+
+}
+.Multiplication p{
+    color: #666666;
+    font-size: 15.2px;
+    font-weight: 400;
+    text-align: center;
+}
+
+/* Multiplication part close */
+
+/* choose section start */
+
+.choose-cointainer{
+    margin: 90px 70px;
+}
+.choose-cointainer h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: #1A1A1A;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.choose-cointainer p{
+    font-size: 17.5px;
+    font-weight: 400;
+    color: #666666;
+    text-align: center;
+    margin: 30px;
+}
+.choose-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 40px;
+}
+.choose-items{
+    background-color: white;
+    padding: 50px 30px;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    margin-top: 40px;
+     
+}
+.choose-items:hover{
+    border: 1px solid #0d7a4f;
+
+}
+.choose-items h3{
+    color: #1A1A1A;
+    font-size: 20.8px;
+    font-weight: 700;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-top:30px ;
+    margin-bottom: 20px;
+}
+.choose-items p{
+    font-size: 15.2px;
+    text-align: left;
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.image{
+    width: 50px;
+    height: 50px;
+    background-color: #E8F5F0;
+    border-radius: 5px;
+    display: flex;
+   justify-content: center;  
+   align-items: center; 
+}
+.choose-img{
+    width: auto;
+    height: 30px;
+     justify-content: center;
+     text-align: center;
+     align-items: center;
+     margin: 0 auto;
+}
+
+/* choose section close */
+
+/* services section start */
+
+
+.Services{
+    background-color: #f8faf9;
+     
+     
+}
+
+.service-container{
+    padding: 90px 70px;
+
+}
+.service-container h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: #1A1A1A;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.service-container p{
+    font-size: 17.5px;
+    font-weight: 400;
+    color: #666666;
+    text-align: center;
+    margin: 30px;
+}
+.service-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 40px;
+}
+.servise-contant{
+    background-color: white;
+    padding: 40px 30px;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    margin-top: 40px;
+     
+}
+.servise-contant:hover{
+    border: 1px solid #0d7a4f;
+}
+
+.servise-contant h3{
+    color: #1A1A1A;
+    font-size: 19.2px;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+     
+    margin-bottom: 20px;
+}
+.servise-contant p{
+    font-size: 15.2px;
+    text-align: left;
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+/* services section close */
+
+
+/* contact section start */
+
+.contact-container{
+    margin: 80px 120px;
+}
+
+.contact-container h2{
+    font-size: 40px;
+    font-weight: 700;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #1A1A1A;
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+.contact-container p{
+    color: #666666;
+    font-size: 17.6px;
+    font-weight: 400;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-bottom: 30px;
+}
+.grid-item{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.info-box p{
+    text-align: left;
+}
+.info-box {
+    text-align: left;
+    width: auto;
+    margin: 40px;
+}
+
+.info-box h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1A1A1A;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.info-box h4 {
+    margin-top: 14px;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-bottom: 5px;
+    color: #0a5a38;
+} 
+
+
+.form-box{
+    width: 80%;
+    padding: 20px;
+    background: #f4f7f6;
+    border-radius: 10px;
+    text-align: left;
+    margin-top: 50px;
+}
+label {
+    display: block;
+    margin-top: 12px;
+    color: #444;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+textarea {
+    height: 90px;
+    resize: vertical;
+}
+button {
+    width: 100%;
+    margin-top: 16px;
+    padding: 12px;
+    background: #0d8b52;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #0A5F3D;
+}
+
+/* contact section close */
+ 
+/* footer section part start */
+
+footer{
+    padding: 50px 40px;
+    background-color: #1a1a1a;
+    color: #999;
+    text-align: center;
+
+}
+
+/* footer section part close */
+
+@media(max-width:780px){
+
+    .logo-containar h3{
+        text-align: center;
+    }
+    .nav-containar{
+       flex-direction: column;
+       gap: 20px;
+    }
+    .nav-contant ul{
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+     
+    
+    .hero-containt h1{
+        font-size: 30px;
+    }
+    .hero-containt p{
+        line-height: 20px;
+    }
+    .hero-img img{
+        height: auto;
+    }
+    .visit-btn{
+        margin-right: 0px;
+    }
+    .service-btn{
+        margin-left: 0px;
+    }
+    .hero-container{
+        grid-template-columns: 1fr;
+    }
+    .hero-part{
+        padding: 10px 30px;
+    }
+    .service-btn{
+         padding: 10px 15px;
+
+    }
+    .visit-btn{
+        padding: 10px 15px;
+    }
+    .Multiplication{
+        gap: 20px;
+        grid-template-columns: 1fr 1fr;
+    }
+    .choose-grid{
+        grid-template-columns: 1fr;
+         gap: 20px;
+    }
+    .choose-cointainer{
+    margin: 60px 40px;
+    }
+    .choose-cointainer h2{
+        font-size: 30px;
+    }
+    .choose-items{
+        padding: 40px 30px;
+        gap: 10px;
+    }
+    .service-grid{
+        grid-template-columns: 1fr;
+    }
+    .service-container{
+     padding: 60px 40px;
+
+     }
+    .contact-container{
+      margin: 40px 40px;
+     }
+    .grid-item{
+        grid-template-columns: 1fr;
+    }
+
+    .visit-btn,
+    .service-btn{
+        width: 40%;
+        text-align: center;
+    }
+    .form-box{
+       margin-left: 35px;
+       margin-top: 20px;
+    }
+}
