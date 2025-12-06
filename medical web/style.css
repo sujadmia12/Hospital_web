@@ -7,7 +7,9 @@
 
 header{
     background-color: #ffffff;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.2);     
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2); 
+    top: 0;
+    position: sticky;  
 }
 .nav-containar{
     display: flex;
@@ -485,4 +487,5 @@ footer{
        margin-left: 35px;
        margin-top: 20px;
     }
+
 }
